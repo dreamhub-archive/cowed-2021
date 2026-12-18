@@ -1,0 +1,15 @@
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+// BEGIN_INCLUDE
+#include <dantom\cgi\CGI.dme>
+#include <dantom\db\db.dme>
+#include "alog.dm"
+// END_INCLUDE
