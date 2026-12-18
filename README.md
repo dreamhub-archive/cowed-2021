@@ -23,4 +23,6 @@ https://archive.atomixentertainment.org/cowed-2021
 
 Both preserved builds of Cowed are published here. The earlier, fuller one is at [`cowed`](https://github.com/dreamhub-archive/cowed); they are different enough in layout that neither replaces the other.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
