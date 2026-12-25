@@ -19,7 +19,7 @@ It is the smaller of the two preserved builds: two maps rather than five, and wi
 | **Contents** | 102 source files · 2 maps · 148 icon sheets · 80 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/cowed-2021
+https://atomixentertainment.org/cowed-2021
 
 Both preserved builds of Cowed are published here. The earlier, fuller one is at [`cowed`](https://github.com/dreamhub-archive/cowed); they are different enough in layout that neither replaces the other.
 
